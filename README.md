@@ -84,7 +84,7 @@ Each figure script writes both a vector PDF and a high-resolution PNG to `figure
 | :--- | :--- | :--- | :--- |
 | **Figure 1** | `figures/figure1.{pdf,png}` | `scripts/figure1_surface_standardization.py` | Variational surface standardization onto a 162-vertex icosahedral template ($\mathcal{S}_2$) and whole-embryo PCA trajectories. |
 | **Figure 2** | `figures/figure2.{pdf,png}` | `scripts/figure2_spherical_harmonics.py` | Volume-normalized spherical harmonics ($S_0 \dots S_8$), $SO(3)$ invariance, unsupervised bilateral twin pairing, and alignment-free cross-embryo matching. |
-| **Figure 3** | `figures/figure3.{pdf,png}` | `scripts/figure3_neighbor_cages_puzzle.py` | Local 3D neighbor-cage shape determination, sister-cell divergence, and blind 3D embryonic puzzle reconstruction ($t = 0 \dots 32$). |
+| **Figure 3** | `figures/figure3.{pdf,png}` | `scripts/figure3_neighbor_cages_puzzle.py` | Topology of shape space: Local 3D neighbor-cage shape determination, sister-cell divergence. |
 | **Figure 4** | `figures/figure4.{pdf,png}` | `scripts/figure4_mitotic_circuit.py` | Single-cell oscillations between interphase deformation and mitotic rounding across synchronized cleavage waves. |
 | **Figure 5** | `figures/figure5.{pdf,png}` | `scripts/figure5_langevin_circulation.py` | Shape–velocity phase-space flow $(V, F(X,V))$, Langevin drift and noise inference, cytokinesis alignment, and `Astec-Phmamm5` replication. |
 | **Figure 6** | `figures/figure6.{pdf,png}` | `scripts/figure6_nested_circuits_decoding.py` | Post-112-cell nested lineage circuits and zero-shot cross-embryo fate decoding (`Astec-Phmamm1` $\to$ `Astec-Phmamm5`) across horizons $H = 1 \dots 48$. |
