@@ -108,7 +108,7 @@ Each figure script writes both a vector PDF and a high-resolution PNG to `figure
 
 ## Raw Imaging Data Availability
 
-Raw multiview light-sheet recordings and ASTEC segmentations for *P. mammillata* (`Astec-Phmamm1` and `Astec-Phmamm5`) are available on [MorphoNet](https://morphonet.org/) (Guignard et al., *Science* 2020 <!--; Dokmegang et al., *eLife* 2024->).
+Raw multiview light-sheet recordings and ASTEC segmentations for *P. mammillata* (`Astec-Phmamm1` and `Astec-Phmamm5`) are available on [MorphoNet](https://morphonet.org/) (Guignard et al., *Science* 2020 <!--; Dokmegang et al., *eLife* 2024-->).
 
 ## License
 
