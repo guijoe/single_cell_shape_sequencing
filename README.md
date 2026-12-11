@@ -11,7 +11,7 @@ Analysis and figure-generation code for the manuscript:
 
 This repository contains the standardized 162-vertex blastomere surface meshes, volume-normalized spherical harmonic tables ($S_0 \dots S_{20}$), quantitative benchmarks, and figure scripts used in the study across two live-imaged *Phallusia mammillata* embryos (`Astec-Phmamm1`, 192 frames, $N = 66,993$ cell states; `Astec-Phmamm5`, 90 frames, $N = 13,677$ cell states).
 
-All data required to verify the spherical harmonic operators, re-run the benchmarks, and regenerate all main and appendix figures are bundled under [`data/`](data/README.md) (every file $\le 36\text{ MB}$; no external paths or Git LFS required).
+All data required to verify the spherical harmonic operators, re-run the benchmarks, and regenerate all main and appendix figures are bundled under [`data/`](data/README.md).
 
 ---
 
@@ -36,7 +36,7 @@ conda activate shape-sequencing
 
 ## Quick Verification & Full Reproduction
 
-1. **Verify 3D meshes, volumes, surface areas, spherical harmonics ($S_0 \dots S_8$), and $SO(3)$ rotation invariance (~5 seconds):**
+1. **Verify 3D meshes, volumes, surface areas, spherical harmonics ($S_0 \dots S_8$), and $SO(3)$ rotation invariance:**
    ```bash
    python reproduce_all.py --verify-only
    ```
@@ -108,7 +108,7 @@ Each figure script writes both a vector PDF and a high-resolution PNG to `figure
 
 ## Raw Imaging Data Availability
 
-Raw multiview light-sheet recordings and ASTEC segmentations for *P. mammillata* (`Astec-Phmamm1` and `Astec-Phmamm5`) are available on [MorphoNet](https://morphonet.org/) (Guignard et al., *Science* 2020; Dokmegang et al., *eLife* 2024).
+Raw multiview light-sheet recordings and ASTEC segmentations for *P. mammillata* (`Astec-Phmamm1` and `Astec-Phmamm5`) are available on [MorphoNet](https://morphonet.org/) (Guignard et al., *Science* 2020 <!--; Dokmegang et al., *eLife* 2024->).
 
 ## License
 
