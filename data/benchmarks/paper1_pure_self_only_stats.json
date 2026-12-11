@@ -1,0 +1,202 @@
+{
+  "sweep": {
+    "1": {
+      "window_min": 0.0,
+      "self_acc": 52.59,
+      "self_bal": 25.78,
+      "self_macro_auc": 0.716,
+      "per_tissue_auc": {
+        "Endoderm": 0.738,
+        "Epidermis": 0.791,
+        "Mesenchyme": 0.549,
+        "Muscle / Trunk Mesoderm": 0.771,
+        "Neural Plate": 0.666,
+        "Notochord": 0.78
+      }
+    },
+    "2": {
+      "window_min": 1.5,
+      "self_acc": 53.02,
+      "self_bal": 25.61,
+      "self_macro_auc": 0.728,
+      "per_tissue_auc": {
+        "Endoderm": 0.757,
+        "Epidermis": 0.806,
+        "Mesenchyme": 0.566,
+        "Muscle / Trunk Mesoderm": 0.789,
+        "Neural Plate": 0.67,
+        "Notochord": 0.78
+      }
+    },
+    "4": {
+      "window_min": 4.4,
+      "self_acc": 54.19,
+      "self_bal": 26.36,
+      "self_macro_auc": 0.741,
+      "per_tissue_auc": {
+        "Endoderm": 0.777,
+        "Epidermis": 0.824,
+        "Mesenchyme": 0.56,
+        "Muscle / Trunk Mesoderm": 0.802,
+        "Neural Plate": 0.683,
+        "Notochord": 0.803
+      }
+    },
+    "6": {
+      "window_min": 7.4,
+      "self_acc": 54.65,
+      "self_bal": 26.86,
+      "self_macro_auc": 0.756,
+      "per_tissue_auc": {
+        "Endoderm": 0.792,
+        "Epidermis": 0.839,
+        "Mesenchyme": 0.572,
+        "Muscle / Trunk Mesoderm": 0.818,
+        "Neural Plate": 0.706,
+        "Notochord": 0.808
+      }
+    },
+    "8": {
+      "window_min": 10.3,
+      "self_acc": 55.94,
+      "self_bal": 28.67,
+      "self_macro_auc": 0.773,
+      "per_tissue_auc": {
+        "Endoderm": 0.807,
+        "Epidermis": 0.852,
+        "Mesenchyme": 0.588,
+        "Muscle / Trunk Mesoderm": 0.83,
+        "Neural Plate": 0.732,
+        "Notochord": 0.831
+      }
+    },
+    "12": {
+      "window_min": 16.2,
+      "self_acc": 58.35,
+      "self_bal": 31.96,
+      "self_macro_auc": 0.801,
+      "per_tissue_auc": {
+        "Endoderm": 0.832,
+        "Epidermis": 0.876,
+        "Mesenchyme": 0.614,
+        "Muscle / Trunk Mesoderm": 0.855,
+        "Neural Plate": 0.764,
+        "Notochord": 0.868
+      }
+    },
+    "16": {
+      "window_min": 22.1,
+      "self_acc": 60.45,
+      "self_bal": 34.37,
+      "self_macro_auc": 0.818,
+      "per_tissue_auc": {
+        "Endoderm": 0.847,
+        "Epidermis": 0.892,
+        "Mesenchyme": 0.608,
+        "Muscle / Trunk Mesoderm": 0.873,
+        "Neural Plate": 0.795,
+        "Notochord": 0.892
+      }
+    },
+    "20": {
+      "window_min": 28.1,
+      "self_acc": 63.07,
+      "self_bal": 39.23,
+      "self_macro_auc": 0.832,
+      "per_tissue_auc": {
+        "Endoderm": 0.861,
+        "Epidermis": 0.905,
+        "Mesenchyme": 0.613,
+        "Muscle / Trunk Mesoderm": 0.892,
+        "Neural Plate": 0.808,
+        "Notochord": 0.915
+      }
+    },
+    "24": {
+      "window_min": 34.0,
+      "self_acc": 63.95,
+      "self_bal": 41.11,
+      "self_macro_auc": 0.852,
+      "per_tissue_auc": {
+        "Endoderm": 0.876,
+        "Epidermis": 0.917,
+        "Mesenchyme": 0.659,
+        "Muscle / Trunk Mesoderm": 0.909,
+        "Neural Plate": 0.82,
+        "Notochord": 0.928
+      }
+    },
+    "28": {
+      "window_min": 39.9,
+      "self_acc": 63.88,
+      "self_bal": 41.81,
+      "self_macro_auc": 0.862,
+      "per_tissue_auc": {
+        "Endoderm": 0.885,
+        "Epidermis": 0.92,
+        "Mesenchyme": 0.673,
+        "Muscle / Trunk Mesoderm": 0.922,
+        "Neural Plate": 0.833,
+        "Notochord": 0.94
+      }
+    },
+    "32": {
+      "window_min": 45.8,
+      "self_acc": 64.66,
+      "self_bal": 42.31,
+      "self_macro_auc": 0.878,
+      "per_tissue_auc": {
+        "Endoderm": 0.893,
+        "Epidermis": 0.925,
+        "Mesenchyme": 0.724,
+        "Muscle / Trunk Mesoderm": 0.93,
+        "Neural Plate": 0.84,
+        "Notochord": 0.953
+      }
+    },
+    "36": {
+      "window_min": 51.7,
+      "self_acc": 65.07,
+      "self_bal": 43.1,
+      "self_macro_auc": 0.884,
+      "per_tissue_auc": {
+        "Endoderm": 0.882,
+        "Epidermis": 0.929,
+        "Mesenchyme": 0.746,
+        "Muscle / Trunk Mesoderm": 0.931,
+        "Neural Plate": 0.853,
+        "Notochord": 0.965
+      }
+    },
+    "40": {
+      "window_min": 57.6,
+      "self_acc": 65.32,
+      "self_bal": 42.51,
+      "self_macro_auc": 0.885,
+      "per_tissue_auc": {
+        "Endoderm": 0.882,
+        "Epidermis": 0.928,
+        "Mesenchyme": 0.752,
+        "Muscle / Trunk Mesoderm": 0.933,
+        "Neural Plate": 0.85,
+        "Notochord": 0.968
+      }
+    },
+    "48": {
+      "window_min": 69.4,
+      "self_acc": 66.1,
+      "self_bal": 43.23,
+      "self_macro_auc": 0.886,
+      "per_tissue_auc": {
+        "Endoderm": 0.891,
+        "Epidermis": 0.934,
+        "Mesenchyme": 0.735,
+        "Muscle / Trunk Mesoderm": 0.923,
+        "Neural Plate": 0.861,
+        "Notochord": 0.97
+      }
+    }
+  },
+  "n_train": 10679,
+  "n_test": 11061
+}

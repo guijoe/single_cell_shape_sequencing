@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+*.aux
+*.log
+*.out
+exported_objs/
+exported_Sis/
+
+

@@ -1,0 +1,176 @@
+{
+  "zeroshot_emb1_to_emb5_sweep": {
+    "1": {
+      "window_min": 0.0,
+      "self_acc": 52.59,
+      "self_bal": 25.78,
+      "self_endo_auc": 0.738,
+      "self_nb_acc": 59.22,
+      "self_nb_bal": 32.97,
+      "self_nb_endo_auc": 0.786
+    },
+    "2": {
+      "window_min": 1.5,
+      "self_acc": 53.02,
+      "self_bal": 25.61,
+      "self_endo_auc": 0.757,
+      "self_nb_acc": 58.97,
+      "self_nb_bal": 32.88,
+      "self_nb_endo_auc": 0.798
+    },
+    "4": {
+      "window_min": 4.4,
+      "self_acc": 54.19,
+      "self_bal": 26.36,
+      "self_endo_auc": 0.777,
+      "self_nb_acc": 60.6,
+      "self_nb_bal": 34.72,
+      "self_nb_endo_auc": 0.8
+    },
+    "6": {
+      "window_min": 7.4,
+      "self_acc": 54.67,
+      "self_bal": 26.86,
+      "self_endo_auc": 0.792,
+      "self_nb_acc": 61.6,
+      "self_nb_bal": 35.53,
+      "self_nb_endo_auc": 0.815
+    },
+    "8": {
+      "window_min": 10.3,
+      "self_acc": 55.97,
+      "self_bal": 28.69,
+      "self_endo_auc": 0.808,
+      "self_nb_acc": 63.4,
+      "self_nb_bal": 37.03,
+      "self_nb_endo_auc": 0.831
+    },
+    "12": {
+      "window_min": 16.2,
+      "self_acc": 58.36,
+      "self_bal": 31.96,
+      "self_endo_auc": 0.832,
+      "self_nb_acc": 65.27,
+      "self_nb_bal": 39.47,
+      "self_nb_endo_auc": 0.836
+    },
+    "16": {
+      "window_min": 22.1,
+      "self_acc": 60.45,
+      "self_bal": 34.37,
+      "self_endo_auc": 0.847,
+      "self_nb_acc": 67.25,
+      "self_nb_bal": 41.92,
+      "self_nb_endo_auc": 0.844
+    },
+    "20": {
+      "window_min": 28.0,
+      "self_acc": 63.07,
+      "self_bal": 39.23,
+      "self_endo_auc": 0.861,
+      "self_nb_acc": 68.88,
+      "self_nb_bal": 44.47,
+      "self_nb_endo_auc": 0.85
+    },
+    "24": {
+      "window_min": 33.9,
+      "self_acc": 63.99,
+      "self_bal": 41.13,
+      "self_endo_auc": 0.876,
+      "self_nb_acc": 69.93,
+      "self_nb_bal": 47.85,
+      "self_nb_endo_auc": 0.872
+    },
+    "32": {
+      "window_min": 45.8,
+      "self_acc": 64.71,
+      "self_bal": 42.33,
+      "self_endo_auc": 0.893,
+      "self_nb_acc": 68.76,
+      "self_nb_bal": 45.78,
+      "self_nb_endo_auc": 0.903
+    }
+  },
+  "emb5_majority_baseline": 48.26,
+  "emb5_n_test": 11061,
+  "emb5_per_tissue_auc_self_h1": {
+    "Endoderm": 0.738,
+    "Notochord": 0.78,
+    "Epidermis": 0.791,
+    "Neural Plate": 0.666,
+    "Muscle / Trunk Mesoderm": 0.771,
+    "Mesenchyme": 0.549
+  },
+  "emb5_per_tissue_auc_self_nb_h24": {
+    "Endoderm": 0.872,
+    "Notochord": 0.951,
+    "Epidermis": 0.933,
+    "Neural Plate": 0.91,
+    "Muscle / Trunk Mesoderm": 0.943,
+    "Mesenchyme": 0.798
+  },
+  "emb5_macro_auc_self_h1": 0.716,
+  "emb5_macro_auc_self_nb_h24": 0.901,
+  "frame64_emb1_1nn_purity": {
+    "n": 201,
+    "h1": 55.2,
+    "h24": 91.0
+  },
+  "frame64_emb5_1nn_purity": {
+    "n": 202,
+    "h1": 53.0,
+    "h24": 82.2
+  },
+  "multipole_S1_S4_emb1": {
+    "Endoderm": [
+      0.442,
+      0.319,
+      1.516,
+      -0.493
+    ],
+    "Notochord": [
+      0.019,
+      1.35,
+      0.369,
+      -0.633
+    ],
+    "Neural Plate": [
+      0.279,
+      0.124,
+      0.068,
+      0.322
+    ],
+    "Epidermis": [
+      0.072,
+      -0.237,
+      -0.12,
+      0.247
+    ]
+  },
+  "multipole_S1_S4_emb5": {
+    "Endoderm": [
+      0.846,
+      0.121,
+      0.838,
+      -0.593
+    ],
+    "Notochord": [
+      0.11,
+      1.15,
+      0.199,
+      -0.376
+    ],
+    "Neural Plate": [
+      0.101,
+      -0.086,
+      -0.079,
+      0.443
+    ],
+    "Epidermis": [
+      0.516,
+      -0.299,
+      -0.257,
+      0.373
+    ]
+  }
+}
